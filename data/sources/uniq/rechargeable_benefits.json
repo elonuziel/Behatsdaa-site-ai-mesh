@@ -2,8 +2,8 @@
   "metadata": {
     "title": "כרטיס נטען 15% הנחה - מועדון UNIQ / MAX",
     "scraper": "scrape_max_pdf.py",
-    "last_updated": "2026-11-30T13:08:05.536279Z",
-    "last_verified": "2026-11-30T13:08:05.536279Z",
+    "last_updated": "2026-12-01T20:37:28.509374Z",
+    "last_verified": "2026-12-01T20:37:28.509374Z",
     "source_type": "PDF",
     "source_pdf_url": "https://www.max.co.il/api/umbraco/getImage?imageName=gc-ex-digital.pdf",
     "source_pdf_hash": "8053ce410a2308dceeebb9ec4d42f475594afdf9322e6502424d0d9e9e7d1563",
@@ -182,8 +182,8 @@
         },
         {
           "tab": "C",
-          "target_id": "brand-4008",
-          "name": "שובר מולטי הכולל את רשת FOOT LOCKER (ארה\"ב)",
+          "target_id": "brand-3941",
+          "name": "שובר מולטי הכולל את רשת FOOT LOCKER (יוון)",
           "label": "מבצע והטבת רשת"
         }
       ]
