@@ -9,9 +9,13 @@ const MarkerClustererClass: any =
   (markerClustererPkg as any)[defKey]?.MarkerClusterer ||
   (markerClustererPkg as any)[defKey];
 
+// No hardcoded fallback key: a Maps key committed to this public repo was
+// exposed and appears to have been scraped and used against Places API,
+// hitting the daily Maps Demo Key quota (Google notice 2026-12-16). The key
+// must come from VITE_GOOGLE_MAPS_API_KEY (GitHub Actions secret / local
+// .env), restricted by HTTP referrer and API in Google Cloud Console.
 const GOOGLE_MAPS_API_KEY =
-  (typeof import.meta !== 'undefined' && (import.meta as any).env?.VITE_GOOGLE_MAPS_API_KEY) ||
-  'AIzaSyDgwgC8GjCKP9_vGTluGFiECIq15Nz9BeQ';
+  (typeof import.meta !== 'undefined' && (import.meta as any).env?.VITE_GOOGLE_MAPS_API_KEY) || '';
 
 const darkMapStyles = [
   { elementType: 'geometry', stylers: [{ color: '#1e293b' }] },
